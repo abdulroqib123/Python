@@ -6,7 +6,8 @@ while zahl < 10:
       print(zahl)
 """
 
-"""n = int(input("Gib eine zahl ein: "))
+"""
+n = int(input("Gib eine zahl ein: "))
 summe = 0
 count = 1
 
@@ -16,9 +17,11 @@ while n >= count:
       count = count + 1
       
 print(summe)
-print("ende")"""
+print("ende")
+"""
 
-"""eingabePass = ""
+"""
+eingabePass = ""
 passwort = "budu"
 
 while eingabePass != passwort:
@@ -29,7 +32,20 @@ while eingabePass != passwort:
             print("Richtig! Zugriff erlaubt")
 """
 
-zahl = 0
-while zahl < 20:
-      zahl += 2
+zahl = 2
+while zahl % 2 == 0 and zahl <= 20:
       print(zahl)
+      zahl += 2
+
+"""
+geheimZahl = 5
+rat = 0
+while geheimZahl != rat:
+      rat = int(input("Rate die Zahl: "))
+      if rat > geheimZahl:
+            print("Zu hoch")
+      else:
+            print("Zu niedrig")
+
+print("Richtig! Du hast gewonnen")
+"""
