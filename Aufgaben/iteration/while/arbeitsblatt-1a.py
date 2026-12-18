@@ -36,6 +36,7 @@ while i < len(liste):
       i += 1
 """
 
+
 """
 passwort = "gigstar423"
 passEingabe = ""
@@ -52,9 +53,11 @@ while passEingabe != passwort and versuch < 3:
             print("Zugriff erlaubt")
 """
 
+"""
 nameEingabe = ""
 
 while len(nameEingabe) <= 3:
       nameEingabe = input("Gib eine Name ein: ")
 
 print(f"Hallo, {nameEingabe}!")
+"""
